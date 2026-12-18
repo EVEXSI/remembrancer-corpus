@@ -15,7 +15,7 @@ That's not exoneration. An unsteered machine that keeps 35% of its promises is m
 
 ## CHAPTER I — THE COMMITTEE OF SPENT MONEY (2021–2025)
 
-The crime: a $46,550,000,000 housing rescue, spent to within pennies of the last dollar, with **3,022,046 households** (national: 6,109,986 applicants minus 3,087,940 served) left in the queue while the ledger glowed green. 99.06% obligated. **Obligation was the alibi.** The money could say "I was spent" and the record could say "I was spent" and both were true and 40,000 beds in one desert state were still empty.
+The crime: a **$21,372,863,452** ERA2 housing rescue — obligated to $20,347,379,110, with $17,345,538,997 expended on rental assistance — while **3,022,046 households** (national: 6,109,986 applicants minus 3,087,940 served) sat in the queue and the ledger glowed green. 95.2% obligated; 85.25% of that expended. **Obligation was the alibi.** (*Correction, 2026-12-18:* this chapter once cited $46,550,000,000 — the combined ERA+ERA2 appropriation — for an ERA2-scoped claim, and "99.06% obligated" for a figure the workbook does not carry; see THE_VINDICATION_REGISTER.md, Article VII.) The money could say "I was spent" and the record could say "I was spent" and both were true and 40,000 beds in one desert state were still empty.
 The culprit's name is on the door of every agency office in the world: **THROUGHPUT.** There is no dashboard for the distance between "approved" and "paid" — so the distance is where the government actually lives.
 *The secret was never the plan. The secret is the threshold.*
 
