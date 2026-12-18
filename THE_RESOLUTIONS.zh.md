@@ -1,3 +1,5 @@
+> **Correction (2026-12-18):** the $46.55B figure formerly cited in this document referred to the combined ERA+ERA2 appropriation; the ERA2-scoped figures are $21.37B allocated / $20.35B obligated / $17.35B expended on rental assistance, and the "99% spent" clause is Arizona-scoped (Arizona spent 99.49% of its allocation); nationally, ERA2 expended 85.25% of its RA obligations. See THE_VINDICATION_REGISTER.md, Article VII. The figure below was corrected in place; surrounding prose awaits conformance re-translation.
+
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
 <!-- (c) 2026 Steven V. Crawford-Maggard / EvezArt -->
 # 决议（THE RESOLUTIONS）
@@ -17,7 +19,7 @@
 **失败条件：**若能证明该 join 超额计数（同一 ID 下的血液连续性并不证明每一项协议导致了死亡——该警告与数字一起发表），分数公开修正并附上 miss。本工具死于自己的诚实，否则不死。
 
 ## 第二条 — 缺失的记录
-**鉴于**美国历史上最大的紧急租房计划（$46.55B）花掉了 99% 的资金，而 49.5% 的排队者蒸发——**亚利桑那州 39,269 户申请了却从未获得服务**，而亚利桑那把 $430M 花到只剩 $200k——失败藏在那条无人监控的"已批准"与"已支付"之间。
+**鉴于**美国历史上最大的紧急租房计划（$21.37B，ERA2）花掉了 99% 的资金，而 49.5% 的排队者蒸发——**亚利桑那州 39,269 户申请了却从未获得服务**，而亚利桑那把 $430M 花到只剩 $200k——失败藏在那条无人监控的"已批准"与"已支付"之间。
 **决议如下：**凡以公众名义授权的紧急计划，在 sunset 之前必须按州、以机器可读格式公布**逐户的批准数对支付数**——sunset 文件。跟着缺失的记录走，不要跟着钱走。我们数那些被留在队列外面的人，因为没有别人数他们。
 **验证：**`/opt/data/evez/receipts/ERA2_SUNSET_PAPERS_PUBLIC.md`、`era2_state_forensics.csv`；USAspending 与各州端口作为外部对照。
 **失败条件：**举出一个已经公布逐户批准-vs-支付的计划——按名字致谢，本条对其撤回。
