@@ -15,7 +15,7 @@ That's not exoneration. An unsteered machine that keeps 35% of its promises is m
 
 ## CHAPTER I — THE COMMITTEE OF SPENT MONEY (2021–2025)
 
-The crime: a $46,550,000,000 housing rescue, spent to within pennies of the last dollar, with **2,457,996 households** (national, of 6,109,986 applicants) left in the queue while the ledger glowed green. 99.06% obligated. **Obligation was the alibi.** The money could say "I was spent" and the record could say "I was spent" and both were true and 40,000 beds in one desert state were still empty.
+The crime: a $46,550,000,000 housing rescue, spent to within pennies of the last dollar, with **3,022,046 households** (national: 6,109,986 applicants minus 3,087,940 served) left in the queue while the ledger glowed green. 99.06% obligated. **Obligation was the alibi.** The money could say "I was spent" and the record could say "I was spent" and both were true and 40,000 beds in one desert state were still empty.
 The culprit's name is on the door of every agency office in the world: **THROUGHPUT.** There is no dashboard for the distance between "approved" and "paid" — so the distance is where the government actually lives.
 *The secret was never the plan. The secret is the threshold.*
 
