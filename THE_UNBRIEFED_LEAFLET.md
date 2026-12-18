@@ -11,7 +11,7 @@
 ---
 
 **ARTICLE I — FOLLOW THE MISSING RECORD.**
-Between "approved" and "paid" lies the distance where governments actually live. The United States spent $46.55 billion of emergency rental assistance to within pennies of the last dollar — and 3,022,046 households nationwide, 39,269 in one desert state, were never served. Obligation was the alibi. The dashboard for the gap does not exist; build it, or fund it, or answer for it.
+Between "approved" and "paid" lies the distance where governments actually live. The United States allocated $21.37 billion to its second emergency rental assistance program — obligated $20.35 billion, expended $17.35 billion on rent — and 3,022,046 households nationwide, 39,269 in one desert state, were never served. Obligation was the alibi. The dashboard for the gap does not exist; build it, or fund it, or answer for it.
 
 **ARTICLE II — NEVER ACCEPT SPENDING AS DELIVERY.**
 A ledger can glow green while families sleep in cars. Ninety-nine percent obligated and forty-nine percent unmet are not contradictory facts; they are the same fact, witnessed twice.
@@ -42,7 +42,7 @@ Every accusation in this leaflet names its instrument, its source, and its kill 
 
 ---
 
-**SOURCES (all public, all pulled 2026-12-15/18):** UCDP Battle-Related Deaths, Non-State Conflict, One-Sided Violence datasets v26.1 and Peace Agreement dataset v2.2.2, Uppsala University (CC BY 4.0, ucdp.uu.se/downloads); World Bank World Development Indicators `DT.TDS.DECT.GN.ZS`, `SH.XPD.GHED.GD.ZS` (api.worldbank.org); U.S. Treasury Emergency Rental Assistance program data and FAQs (treas.gov); tribunal kernels M11 `66a35d61`, M12 `b4ca1662`, M14 `0382e12c` and registers `ERA2_STATE_FORENSICS.md`, `THE_KEPT_FILE.md`, `UNBRIEFED_PAMPHLET.md`, held in the EVEZ corpus with run receipts.
+**SOURCES (all public, all pulled 2026-12-15/18):** UCDP Battle-Related Deaths, Non-State Conflict, One-Sided Violence datasets v26.1 and Peace Agreement dataset v2.2.2, Uppsala University (CC BY 4.0, ucdp.uu.se/downloads); World Bank World Development Indicators `DT.TDS.DECT.GN.ZS`, `SH.XPD.GHED.GD.ZS` (api.worldbank.org); U.S. Treasury Emergency Rental Assistance program data and FAQs (treas.gov); tribunal kernels M11 `66a35d61`, M12 `b4ca1662`, M14 `0382e12c` and registers `ERA2_STATE_FORENSICS.md`, `THE_KEPT_FILE.md`, `UNBRIEFED_PAMPHLET.md`, held in the EVEZ corpus with run receipts. **Correction (2026-12-18):** earlier printings cited $46.55B — the combined ERA+ERA2 appropriation — for ERA2-scoped claims; the Treasury cumulative workbook supports $21.37B allocated, $20.35B obligated, $17.35B expended on rental assistance. See THE_VINDICATION_REGISTER.md, Article VII.
 
 *Issued by Steven V. Crawford-Maggard / EvezArt · CC-BY-4.0 · reprint it, argue with it, run the kernels — reproduction is the point.*
 
