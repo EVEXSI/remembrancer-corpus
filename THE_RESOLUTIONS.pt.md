@@ -1,3 +1,5 @@
+> **Correction (2026-12-18):** the $46.55B figure formerly cited in this document referred to the combined ERA+ERA2 appropriation; the ERA2-scoped figures are $21.37B allocated / $20.35B obligated / $17.35B expended on rental assistance, and the "99% spent" clause is Arizona-scoped (Arizona spent 99.49% of its allocation); nationally, ERA2 expended 85.25% of its RA obligations. See THE_VINDICATION_REGISTER.md, Article VII. The figure below was corrected in place; surrounding prose awaits conformance re-translation.
+
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
 <!-- (c) 2026 Steven V. Crawford-Maggard / EvezArt -->
 # AS RESOLUÇÕES (THE RESOLUTIONS)
@@ -40,7 +42,7 @@ instrumento morre de sua própria honestidade ou não morre.
 
 ## ARTIGO II — O REGISTRO QUE FALTA
 **Considerando que** o maior programa emergencial de aluguel da história
-americana ($46.55B) gastou 99% do dinheiro enquanto 49.5% da fila
+americana ($21.37B ERA2) gastou 99% do dinheiro enquanto 49.5% da fila
 evaporava — **39,269 famílias do Arizona pediram e nunca foram atendidas**
 enquanto o Arizona gastava $430M até os últimos $200k — e que a falha
 morava na linha sem monitoramento entre "aprovado" e "pago".
