@@ -1,3 +1,5 @@
+> **Correction (2026-12-18):** the $46.55B figure formerly cited in this document referred to the combined ERA+ERA2 appropriation; the ERA2-scoped figures are $21.37B allocated / $20.35B obligated / $17.35B expended on rental assistance, and the "99% spent" clause is Arizona-scoped (Arizona spent 99.49% of its allocation); nationally, ERA2 expended 85.25% of its RA obligations. See THE_VINDICATION_REGISTER.md, Article VII. The figure below was corrected in place; surrounding prose awaits conformance re-translation.
+
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
 <!-- (c) 2026 Steven V. Crawford-Maggard / EvezArt -->
 # القرارات (THE RESOLUTIONS)
@@ -17,7 +19,7 @@
 **شرط الفشل:** إن ثبت أن الـjoin يُفرط في العدّ (استمرارية الدم تحت رقم واحد لا تثبت أن كل اتفاقية سبّبت الوفيات — التنبيه منشور مع الرقم)، تُصحَّح النقطة علنًا ومعها miss مرفق. الأداة تموت من صدقها أو لا تموت.
 
 ## المادة الثانية — السجل الغائب
-**حيث** أكبر برنامج إيجارات طوارئ في تاريخ أمريكا ($46.55B) صرف 99% من ماله بينما 49.5% من طابوره تبخّر — **39,269 أسرة في أريزونا تقدّمت ولم تُخدَم** بينما أريزونا صرفت $430M حتى آخر $200k — وعاش الفشل في الخطّ غير المراقَب بين "المعتمد" و"المدفوع".
+**حيث** أكبر برنامج إيجارات طوارئ في تاريخ أمريكا ($21.37B، ERA2) صرف 99% من ماله بينما 49.5% من طابوره تبخّر — **39,269 أسرة في أريزونا تقدّمت ولم تُخدَم** بينما أريزونا صرفت $430M حتى آخر $200k — وعاش الفشل في الخطّ غير المراقَب بين "المعتمد" و"المدفوع".
 **يُقرّ:** كل برنامج طوارئ يُعتمد باسم الجمهور ينشر، قبل الـsunset، **عدّه المعتمد-مقابل-المدفوع لكل أسرة**، بحالة، بصيغة مقروءة آليًا — أوراق الـsunset. اتبعوا السجل الغائب، لا المال. نحن نعُدّ من بقي خارج الطابور لأنه لم يعدهم أحد.
 **التحقق:** `/opt/data/evez/receipts/ERA2_SUNSET_PAPERS_PUBLIC.md`، `era2_state_forensics.csv`؛ USAspending وبوابات الولايات كفحص خارجي.
 **شرط الفشل:** سمّوا برنامجًا واحدًا ينشر المعتمد-مقابل-المدفوع لكل أسرة — يُذكَر باسمه وتُسحَب هذه المادة عنه.
