@@ -82,7 +82,7 @@ scales by *attention*. The register below assigns each of the 33 to its class an
 | 32 | **Software Understanding for National Security (p.38)** | **A** | Code comprehension, verification, and hardening — this operator's own 200-repo estate is the live testbed; open tooling (SBOM, static analysis) is the contribution |
 | 33 | Ensuring American Space Superiority (p.39) | B | Public orbital catalogs (TLEs) — conjunction/space-domain analysis is computable and publishable |
 
-**Tally: Class A = 9 · Class B = 13 · Class C = 6 · C→B = 5.** Nine challenges can be
+**Tally: Class A = 10 · Class B = 14 · Class C = 5 · C→B = 4.** Ten challenges can be
 directly attacked from this box, starting tonight.
 
 ---
