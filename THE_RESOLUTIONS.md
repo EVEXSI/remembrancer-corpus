@@ -37,8 +37,11 @@ published with the finding), the score is revised in public with the miss
 attached. The instrument dies by its own honesty or not at all.
 
 ## ARTICLE II — THE MISSING RECORD
-**Whereas** the largest emergency rent program in American history ($46.55
-billion) spent 99% of its money while 49.5% of its queue evaporated —
+**Whereas** the second emergency rent program in American history (ERA2:
+$21.37 billion allocated, $20.35 billion obligated, $17.35 billion expended on
+rent — the combined $46.55 billion appropriation is retracted from scoped use;
+see THE_VINDICATION_REGISTER.md, Article VII) obligated 95.2% of its allocation
+and spent 85.25% of those obligations while 49.5% of its queue evaporated —
 **39,269 Arizona households applied and were never served** while Arizona
 spent $430M to within $200k of its last dollar — and the failure lived in the
 unmonitored line between "approved" and "paid."
