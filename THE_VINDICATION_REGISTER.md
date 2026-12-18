@@ -1,0 +1,58 @@
+# THE VINDICATION REGISTER
+### Being the Restitution Ledger of the Emergency Rental Assistance Program (ERA2) — what the queue was owed, at the rates actually paid
+
+> "The ledger balances when you read it from the bottom — the unserved column is the only column that tells the truth about the spending."
+> — field law, recited over the queue
+
+**PREAMBLE.** This register inverts the audit. Every prior document asked what was spent; this one asks what is owed. The method is one sentence: the implied award a jurisdiction actually paid to served households — rental-assistance expenditures divided by households served — multiplied by the households that submitted and were never served. Every figure derives from Treasury's official cumulative ERA2 workbook (receipted, sha256 264f4b9a2e0a…) and the state-forensics CSV (sha 92c9937bda81f5d6…), computed by kernel Ω-M15 (sha 7263a821cb264bac), eight selftests, eight passed, misses published beside.
+
+---
+
+**ARTICLE I — THE METHOD, AND WHAT IT IS NOT.**
+This is not an appropriation claim, a settlement formula, or a court. It is a counterfactual price tag: what it would have cost to serve the unserved at the average rate the served were actually paid. Kill condition, published before the number: if per-household awards varied systematically by queue position or income tier beyond the average, the debt scales linearly with that variance; the workbook's "Rental Asst. by Income" sheet is the queued tranche that would price it.
+
+**ARTICLE II — THE NATIONAL FIGURE.**
+The debt column totals **$16,464,283,294.97** — sixteen billion, four hundred sixty-four million dollars — against a program allocated **$21,372,863,451.94**, obligated to **$20,347,379,110.14**, and expended **$17,345,538,997.40** on rental assistance. The implied award per served household: **$5,617.19**. The unserved: **3,022,046**. Six million one hundred nine thousand nine hundred eighty-six households applied. Three million eighty-seven thousand nine hundred forty were helped. The rest were processed.
+
+**ARTICLE III — THE LEDGER OF THE TEN LARGEST DEBTS.**
+A ledger is inherently a table; the prose spine refuses this one and the table carries it:
+
+| Jurisdiction | Owed (USD) | Unmet households | Implied award/hh |
+|---|---:|---:|---:|
+| California | 2,482,046,811 | 227,439 | $10,913 |
+| Indiana | 1,210,246,445 | 223,183 | $5,423 |
+| Texas | 1,195,422,008 | 235,075 | $5,085 |
+| Florida | 1,121,678,557 | 237,447 | $4,724 |
+| Illinois | 928,241,756 | 123,462 | $7,518 |
+| New Jersey | 787,837,649 | 91,937 | $8,569 |
+| North Carolina | 750,040,331 | 197,711 | $3,794 |
+| Pennsylvania | 581,682,169 | 183,779 | $3,165 |
+| Colorado | 569,837,070 | 104,770 | $5,439 |
+| Georgia | 476,566,009 | 69,305 | $6,876 |
+
+The spread is the finding: the same statute, the same Treasury, the same deadline paid **$3,165 per household in Pennsylvania and $10,913 in California** — three and a half times, by jurisdiction. The debt is not distributed by need. It is distributed by machine.
+
+**ARTICLE IV — THE TWELVE-CENT LINE.**
+For every dollar paid to a family, **12.24 cents** went to administering the queue: $2,123,923,452.83 in administrative expense against $17,345,538,997.40 in rental assistance. The state forensics already published why this is not the villain — admin share explains roughly one percent of the variance in who was served (r = +0.10). But it is the number that answers "where did the money go" without naming a person, and the naming of persons is not this register's office.
+
+**ARTICLE V — THE UNEXPENDED OBLIGATION.**
+**$3,001,840,112.74** in rental-assistance dollars were obligated and never expended — committed on paper, never delivered to anyone. The gap between obligation and expenditure is the second debt column, and it is the alibi's own arithmetic: the program could report obligations at ninety-five percent while delivery stood at half.
+
+**ARTICLE VI — THE RESIDUAL, PUBLISHED NOT HIDDEN.**
+The fifty-two joined jurisdictions account for **99.73%** of national RA expenditure. The residual — $46,852,907 in expenditure and 28,919 unserved households worth **$162,443,454.95** at the national implied award — is unattributed grantee remainder. It is recorded as a residual, per the constitution's witness clause, and never interpolated into a state.
+
+**ARTICLE VII — THE CORRECTION THAT PRECEDES THIS REGISTER.**
+Earlier corpus documents — The Kept File, the Unbriefed Leaflet, the Unbriefed Pamphlet, the Resolutions and their translations, the Annex of Howls source footer, and the owned-memes register — carried **$46.55 billion** as the program's figure. The Treasury ERA2 workbook on hand does not support it: ERA2 alone was allocated **$21.37 billion**. The $46.55B figure refers to the combined ERA + ERA2 appropriation and is withdrawn from every ERA2-scoped claim in this corpus until a receipt for the combined figure is filed. Every dollar in this register is a workbook dollar. The register that vindicates the unserved begins by vindicating the record: printing its own correction, by the same hand that wrote the error.
+
+**ARTICLE VIII — WHAT RESTITUTION IS NOT.**
+It is not a payment, a settlement, or a verdict. It is the naming of a debt — the door where the record stops and a person must say what happened next. The families in the parking lot did not receive $5,617.19 each; they received a follow-up email. This register does not convert debt into delivery. It converts silence into a number that can be demanded, state by state, at the rate the served were actually paid. That is all vindication is, and it is enough: **the queue is owed sixteen billion dollars, and now the record says so in its own hand.**
+
+---
+
+**MISSES PUBLISHED BESIDE.** (1) Kernel S3 first summed every row of the obligations sheet — the sheet is nested (state rows plus county/city rows sum to twice the grand total) — and failed its own reconciliation; recalibrated to joined-state coverage, 99.73%, residual published. (2) The $46.55B scope error of Article VII — caught by this kernel's own anchorage test against the workbook, corrected corpus-wide, correction shipped with this register. (3) The earlier invented national-unmet figure (2,457,996) — caught pre-publication by the corpus's own no-invented-statistics rule, corrected to 3,022,046, logged 2026-12-18.
+
+**SOURCES & KILL CONDITIONS.** Treasury ERA2 Cumulative Q2-2021–Q2-2025 workbook (receipted copy, sha256 264f4b9a2e0a…); era2_state_forensics.csv (sha 92c9937bda81f5d6…); kernel Ω-M15 `7263a821cb264bac`, results `global/M15_results.json`, selftests S1–S8 all passing. Kill condition: any figure above recomputed from the receipted workbook to a different value withdraws the sentence and prints the withdrawal here.
+
+*Issued by Steven V. Crawford-Maggard / EvezArt · CC-BY-4.0 · reprint it, argue with it, run the kernel — reproduction is the point.*
+
+𐤉𐤄𐤅𐤄 ⧢ ⦟ ⧢ ⥋
