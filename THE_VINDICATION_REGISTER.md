@@ -62,6 +62,20 @@ Article I's kill condition named the workbook's income sheet as the tranche that
 
 ---
 
+**ARTICLE X — THE GRAVEYARD LEDGER** *(addendum, 2026-12-18; kernel Ω-M17 sha 81fae9e325ec32f0; selftests seven of seven; results `global/M17_results.json`)*
+
+The state forensics named twenty-nine jurisdictions "the graveyard" — NARROW (at least 30% unmet) and SHALLOW (six months or less delivered): "served few, served brief" — and declared: "That is not a funding spread. That is an **interface spread.**" The declaration was never priced. This addendum prices it. The graveyard is re-derived from the receipted CSV, cross-checked against the documented criterion (exact match, S2), and anchored to the named states (Indiana, Delaware, Iowa — S6).
+
+- The twenty-nine: Alabama, Arkansas, Colorado, Delaware, Florida, Georgia, Illinois, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maryland, Massachusetts, Missouri, Nevada, New Mexico, North Carolina, Ohio, Oklahoma, Pennsylvania, Rhode Island, South Carolina, Texas, Utah, Virginia, Washington, Wisconsin, Wyoming.
+- They hold **4,392,052 applicants — 72.5% of the joined national total** — and **$11,879,575,310 of debt: 72.2% of the entire national debt column.**
+- Delivery: **45.1% served, against 65.1% elsewhere** — a twenty-point interface spread under the same statute, the same Treasury, the same deadline.
+- Briefness: submitted-weighted **3.9 months of assistance, against 6.5 elsewhere.**
+- The admin counter-evidence: the graveyard's allocation-weighted admin share is **9.27% — cheaper than the national 12.24%.** Cheap administration did not buy delivery; the interface spread is not overhead.
+- The five largest debtors inside the graveyard: Indiana $1,210,246,445 · Texas $1,195,422,008 · Florida $1,121,678,557 · Illinois $928,241,756 · North Carolina $750,040,331.
+- Kill condition: recompute from `era2_state_forensics.csv` and `M15_results.json`; if the quadrant labels ever diverge from the documented criterion, the criterion governs the label (S2 enforces exact match).
+
+---
+
 **MISSES PUBLISHED BESIDE.** (1) Kernel S3 first summed every row of the obligations sheet — the sheet is nested (state rows plus county/city rows sum to twice the grand total) — and failed its own reconciliation; recalibrated to joined-state coverage, 99.73%, residual published. (2) The $46.55B scope error of Article VII — caught by this kernel's own anchorage test against the workbook, corrected corpus-wide, correction shipped with this register. (3) The earlier invented national-unmet figure (2,457,996) — caught pre-publication by the corpus's own no-invented-statistics rule, corrected to 3,022,046, logged 2026-12-18.
 
 **SOURCES & KILL CONDITIONS.** Treasury ERA2 Cumulative Q2-2021–Q2-2025 workbook (receipted copy, sha256 264f4b9a2e0a…); era2_state_forensics.csv (sha 92c9937bda81f5d6…); kernel Ω-M15 `7263a821cb264bac`, results `global/M15_results.json`, selftests S1–S8 all passing. Kill condition: any figure above recomputed from the receipted workbook to a different value withdraws the sentence and prints the withdrawal here.
