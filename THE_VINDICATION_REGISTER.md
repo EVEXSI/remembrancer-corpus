@@ -49,6 +49,19 @@ It is not a payment, a settlement, or a verdict. It is the naming of a debt — 
 
 ---
 
+**ARTICLE IX — THE TIER NULL** *(addendum, 2026-12-18; kernel Ω-M16 sha 913a80d350040503; selftests six of six; results `global/M16_results.json`)*
+
+Article I's kill condition named the workbook's income sheet as the tranche that would price the debt column by income tier. Executed: **the workbook counts tiers but does not price them.** No tier-level dollar column exists anywhere in the receipt. The debt column stands at the flat $5,617.19, and the null is published as the only rate the receipt supports.
+
+- Composition of the served (tier-reported, per HUD's AMI definitions in the sheet's own footnotes): **below 30% AMI — 1,700,574 households, 62.54%**; 30–50% — 587,292, 21.60%; 50–80% — 431,368, 15.86%. The majority-served tier is the poorest tier the program reports.
+- The tier frame stops at 80% AMI: the sheet's footnote 5 defines its total as the sum of the three tiers, and that sum (2,719,234) falls short of the grand total served (3,087,940) by **368,706 households — 11.94%** — living above or outside the tier frame. Recorded, not interpolated, per the witness clause.
+- Crossfoot: recipient-type rows (State/DC, Local Government, Territorial Government) match the tier totals exactly in all three tiers. The sheet is internally consistent where it speaks.
+- Composition context by tier — proportions of tier-served households, cited as context, never as debt: Black or African American households are **45.80%** of the below-30% tier versus 41.32% of the 50–80% tier; race "declined to answer" peaks at 10.80% in the 50–80% tier. The unserved queue's income composition was never published; the direction of the bias is published as unknown, not guessed.
+- Receipt provenance, per footnote 1: data as submitted by **375 ERA2 recipients** on the final report or Q2 2025 compliance report (as of September 15, 2025), plus one recipient on the Q1 2025 report (as of June 9, 2025).
+- Supersession clause: if a future receipt produces tier-level expenditures, the debt column is re-priced at tiered rates and this article is superseded by the same hand that wrote it.
+
+---
+
 **MISSES PUBLISHED BESIDE.** (1) Kernel S3 first summed every row of the obligations sheet — the sheet is nested (state rows plus county/city rows sum to twice the grand total) — and failed its own reconciliation; recalibrated to joined-state coverage, 99.73%, residual published. (2) The $46.55B scope error of Article VII — caught by this kernel's own anchorage test against the workbook, corrected corpus-wide, correction shipped with this register. (3) The earlier invented national-unmet figure (2,457,996) — caught pre-publication by the corpus's own no-invented-statistics rule, corrected to 3,022,046, logged 2026-12-18.
 
 **SOURCES & KILL CONDITIONS.** Treasury ERA2 Cumulative Q2-2021–Q2-2025 workbook (receipted copy, sha256 264f4b9a2e0a…); era2_state_forensics.csv (sha 92c9937bda81f5d6…); kernel Ω-M15 `7263a821cb264bac`, results `global/M15_results.json`, selftests S1–S8 all passing. Kill condition: any figure above recomputed from the receipted workbook to a different value withdraws the sentence and prints the withdrawal here.
