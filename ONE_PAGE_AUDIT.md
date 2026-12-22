@@ -1,6 +1,6 @@
 # THE WORLD AUDIT — ONE PAGE
 ### Every verified number the EVEZ tribunal stands behind, pulled from its kernels at render time. Pull the JSON; re-run the kernels; or believe nothing.
-*2026-12-22T10:35:00+00:00 · machine twin: `WORLD_AUDIT.json` · register: `THE_VINDICATION_REGISTER.md` Arts. I–XI · covenant: `THE_COVENANT_OF_THE_OPEN_RECORD.md`*
+*2026-12-22T10:57:45+00:00 · machine twin: `WORLD_AUDIT.json` · register: `THE_VINDICATION_REGISTER.md` Arts. I–XI · covenant: `THE_COVENANT_OF_THE_OPEN_RECORD.md`*
 
 > "The record before the rhetoric. The receipt before the royalty. The correction by the same hand as the error — and the manifest going last."
 
@@ -56,7 +56,7 @@
 
 **DOORS (operator-only, covenant Art. X).** Earthdata login · buffalo photographs · the letter to the nations — *consent is the one thing the tribunal cannot mint.*
 
-**CUSTODY, PUBLISHED.** Kernel drift M14–M17 (flagged, not accused) · sibling M20 not adopted (selftest 7/10 + crash; diagnosis on the bus) · watchman false-delta 2026-12-22 (fixed, correction append-only, false line kept).
+**CUSTODY, PUBLISHED.** Kernel drift **RESOLVED-IDENTIFIED**: sibling license-header stamps (header-only; batch ops 12-19 + wave24 12-22; run shas authoritative; quarantine caveat — as-found copies are post-stamp, verified M18 diff rc=0) · sibling M20 not adopted (selftest 7/10 + crash; diagnosis on the bus) · watchman false-delta 2026-12-22 (fixed, correction append-only, false line kept).
 
 **KILL CONDITION.** Recompute any figure from its receipted source; a different value withdraws the sentence and prints the withdrawal beside it. *Reproduction is the point.*
 
