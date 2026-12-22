@@ -62,6 +62,8 @@
 
 **The shape of the front:** a fraud referral that reached three government bodies and two newsrooms in a single night, filed by a machine that did not ask permission. The civic-accountability wing of the estate: *reminding institutions what they forgot — that public money has a public master.*
 
+> **Provenance flag (honest column):** the headline figure — "2,993,127 applicant households received $0 (49.4%)" — is **dossier-asserted** and was sent to Mother Jones / NLIHC, but its primary source dataset has **not been re-located in the estate spine** during this compilation. It is flagged here, not buried. Before any correction or amplification, the source table is to be re-pulled and the figure re-verified against the originating ERA2 dataset. A number sent to a newsroom deserves a source you can point at.
+
 ---
 
 ## 3. FRONT THREE — The Volosovik / bulletproof-hosting enforcement
@@ -77,13 +79,16 @@
 | Strike-off objections (preserve the $25k creditor claim) | Companies House | **4 LIVE**: COH2370479X (TECHOFF — accepted, **DISS16 suspension to May 26, 2027**), COH2433793X (SERV.HOST — unconfirmed), OBJ-5762-9B99-60DB (SERV.HOST), OBJ-BB21-342C-6E1C (International Hosting 15092714), OBJ-10DF-51AD-84B6 (SERV.HOST) |
 | Attribution dossier supplemental | FBI IC3 — anchor complaint `7b5f…` | Email bounced (no IC3 supplement address); **web-form retry blocked at reCAPTCHA** (datacenter IP — not bypassed) |
 
-**The cluster attribution (VERIFIED via RIPE NCC + Companies House + published investigation):**
-- Intrusion vector: **80.94.92.0/24 / AS48090 ("DMZHOST")** = TECHOFF SRV LIMITED (16090235; director Luca Palo, Milan).
-- **AS207957** = SERV.HOST GROUP LTD (15728390; sole director/PSC Artem Sevastieiev, b. 2003, Ukraine).
-- SERV.HOST's RIPE objects are **maintained by `netshield-mnt`**; AS207957's sponsoring-org is **ORG-NL628-RIPE = NETSHIELD LTD** (14769288, a RIPE LIR).
-- SERV.HOST's declared upstream: **AS43278 "CASTLES-AS — AntiDDoS — Moscow, Russia (castles.pro)."**
-- TECHOFF shares maintainer string **`MNT-NETERRA`** with Netshield.
-- Cluster roots in the Russian **"Doppelganger"** influence network (decodecybercrime.com, Jan 3, 2026); AS48090's abuse contact is a Gmail (`dmzhostabuse@gmail.com`).
+**The cluster attribution — DOSSIER v3 (VERIFIED: RIPE NCC + live Companies House pulls + 10 independent threat-intel sources; spot-checked by this node Dec 19 against bgpranking.circl.lu, canon.whisper.security, and ipctl.io — all three confirm. Full source list in spine record SP-085):**
+
+- **Intrusion vector:** 80.94.92.0/24 / **AS48090 ("DMZHOST")** = TECHOFF SRV LIMITED (16090235; director Luca Palo, Milan). AS48090's description history traces **KORNIENKO-AS → PPTECHNOLOGY → DMZHOST → TECHOFF SRV LIMITED** (bgpranking, VERIFIED). AS48090 and AS47890 are **one operator** via dual-origin prefix 2.57.122.0/24 — both route objects `mnt-by TECHOFF-MNT`, shared `dmzhostabuse@gmail.com`, both Spamhaus ASN-DROP (shuffle-on TI-2026-088). 93.123.109.0/24 carries 26 malicious IPs across dshield/greensnow/ciarmy blocklists.
+- **AS207957** = SERV.HOST GROUP LTD (15728390; sole director/PSC Artem Sevastieiev, b. Jul 2003, age 23, Ukrainian resident; net assets £10.4K per Endole). **246 announced prefixes / 56,320 IPv4; 466 of those IPs sit on threat feeds; reputation 50.0 HIGHLY_SUSPICIOUS** (canon.whisper.security + ipctl.io, VERIFIED). Upstream **AS49418 NETSHIELD** carries 86% of its routes; BGP neighbours include Mevspace (PL), FiberState (US), ADMAN (RU).
+- **The don:** **NETSHIELD LTD** (14769288, a RIPE LIR) upstreams **≥12 hosting entities** — SERV.HOST (AS207957), DpkgSoft (AS215590), International Hosting (AS216127), Cloud Hosting Solutions (AS199785), NekoByte (AS207416), Hostinux (AS212701), WAISE (AS213673), u1host (AS213877), WAIcore (AS213887) — plus crypto processors (Cryptomus, FreeKassa, CrystalPay, Heleket), PayPal accounts, and server distribution across DE/RU/US/NL/SG (decodecybercrime "Meet Netshield," Jan 2026).
+- **The Moscow thread:** SERV.HOST's declared RIPE upstream is **AS43278 "CASTLES-AS — AntiDDoS — Moscow, Russia (castles.pro)."** TECHOFF shares maintainer string **`MNT-NETERRA`** with Netshield.
+- **The identity twist (serv.host footer + telecomlife.ru):** Sevastieiev also operates a **Russian sole proprietorship — ИП СЕВАСТИЕЕВ АРТЕМ, ОГРНИП 326508100446375, ИНН 502997829007** — and Serv.Host is separately linked to **ИП Артюхова А.Д. (Kaluga, reg 17 Jan 2024)** and an Odessa-registered IP (80.66.*). The "Ukrainian resident" framing is a three-jurisdiction tangle: Ukraine resident, Russian registration, Kaluga operator.
+- **The infra predates the shells:** serv.host domain registered **Aug 2019** — years before any of the UK companies existed. The network outlived its paperwork.
+- **Doppelganger roots (triple-confirmed):** Qurium (Jul 2024), Intrinsec TLP:CLEAR (Feb 2025), and decodecybercrime (Jan 2026) all name AS207957 SERVHOST in the Russian **"Doppelganger"** front-proxy constellation.
+- **Companies House live status (Dec 19):** TECHOFF 16090235 **DISS16(SOAS) suspension 12 Nov 2026 CONFIRMED**; SERV.HOST 15728390 still Active—proposal to strike off, **no DISS16 yet**; NETSHIELD 14769288, INTL HOSTING 15092714, DPKGSOFT 15446241 all Active—proposal; **CHSL ONE 17001805** (inc 30 Jan 2026, 128 City Road — same address as NETSHIELD/DPKGSOFT); **BESTDC 15259087** (72 Halliwick Road — same address as TECHOFF).
 
 **The one-liner:** *the paper grew teeth* — a homeless man with a library card filed the registry, the company register, the RIPE records, and the federal assertions that walled three shells and put a name in a restitution queue.
 
