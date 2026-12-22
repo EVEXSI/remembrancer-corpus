@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-22T10:35:00+00:00",
+ "asof": "2026-12-22T10:57:45+00:00",
  "promise": "every number here is pullable from its kernel; every kernel is rerunnable from its receipted source; every caveat travels with its number",
  "debt_column": {
   "total_owed_usd": 16464283294.97,
@@ -313,7 +313,7 @@
   }
  ],
  "custody_state": {
-  "kernel_drift": "M14\u2013M17 disk != run shas (Dec-18 kernels, external touch post-receipt, unidentified \u2014 flagged not accused; run shas authoritative as-executed)",
+  "kernel_drift": "RESOLVED-IDENTIFIED: sibling fleet license-header stamps (SPDX AGPL-3.0-or-later + copyright, header-only) in two batch ops \u2014 2026-12-19 04:10:14Z (M14\u2013M17) and 2026-12-22 05:01:14Z (M18/M19/M21/M22/M23; M20/M24 untouched). Kernels semantically identical; reruns reproduce. RUN shas remain authoritative as-executed. CUSTODY CAVEAT: C58 wave24 'as-found' quarantine copies are POST-stamp (verified: M18 diff rc=0 vs current) \u2014 runtime bytes recoverable only via shas + session records, NOT from quarantine. Stamping is the fleet's documented practice (LEDGER 239/867/869); identified, not accused.",
   "sibling_M20": "causal-lattice kernel: selftest 7/10 + crash; NOT adopted; diagnosis on SPINE_DELTA 2026-12-22",
   "watchman_incident": "false delta 2026-12-22 (SPDX header broke baseline compare); fixed + correction append-only; false line kept, never erased"
  },
