@@ -1,0 +1,333 @@
+{
+ "asof": "2026-12-22T10:35:00+00:00",
+ "promise": "every number here is pullable from its kernel; every kernel is rerunnable from its receipted source; every caveat travels with its number",
+ "debt_column": {
+  "total_owed_usd": 16464283294.97,
+  "implied_award_per_household_usd": 5617.19,
+  "admin_cents_per_ra_dollar": 12.24,
+  "ra_obligated_unexpended_usd": 3001840112.74,
+  "applicants": 6109986,
+  "served": 3087940,
+  "unmet": 3022046,
+  "era2_allocated_usd": 21372863451.940006,
+  "ra_obligated_usd": 20347379110.14,
+  "ra_expended_usd": 17345538997.400894,
+  "residual_unattributed_usd": 46852906.91,
+  "source": "M15 7263a821 (disk 99a80314, drift flagged)",
+  "register": "THE_VINDICATION_REGISTER.md Art. II"
+ },
+ "graveyard": {
+  "n": 29,
+  "applicant_share": 0.7246,
+  "owed_usd": 11879575309.66,
+  "owed_share_of_national": 0.7215,
+  "served_rate": 0.4513,
+  "served_rate_elsewhere": 0.6506,
+  "months_weighted": 3.94,
+  "months_elsewhere": 6.46,
+  "admin_alloc_weighted_pct": 9.27,
+  "finding": "the graveyard holds 72.5% of applicants and 72.2% of the national debt column while serving at 45.1% vs 65.1% elsewhere \u2014 the spread is the interface, not the funding",
+  "top5": [
+   [
+    "Indiana",
+    1210246444.81
+   ],
+   [
+    "Texas",
+    1195422007.55
+   ],
+   [
+    "Florida",
+    1121678556.63
+   ],
+   [
+    "Illinois",
+    928241756.27
+   ],
+   [
+    "North Carolina",
+    750040330.77
+   ]
+  ],
+  "source": "M17 81fae9e3 (disk 9f4f7ba0, drift flagged)",
+  "register": "Art. III"
+ },
+ "tier_null": {
+  "below30_ami_share_of_tier_reported": 0.625387,
+  "below30_ami_households": 1700574,
+  "tier_frame_stops_at_ami": "80%",
+  "served_above_or_outside_frame": 368706,
+  "residual_pct_of_served": 11.94,
+  "unserved_income_composition": "never published \u2014 bias direction published as unknown, not guessed",
+  "source": "M16 913a80d3 (disk 99911c37, drift flagged)",
+  "register": "Art. IV"
+ },
+ "treaty_full_spectrum": {
+  "agreements_total": 374,
+  "state_tally": {
+   "BROKEN": 225,
+   "QUIET": 80,
+   "FADING": 44,
+   "UNJOINABLE": 25
+  },
+  "shadow_tally": {
+   "BURN": 315,
+   "QUIET": 50,
+   "WARM": 9,
+   "UNMAPPED": 0
+  },
+  "full_spectrum_tally": {
+   "BOTH": 218,
+   "STATE-ONLY": 7,
+   "NEITHER": 35,
+   "SHADOW-ONLY": 89,
+   "UNJOINABLE": 25
+  },
+  "kept_pct_state_only": 35.5,
+  "burn_threshold": 100,
+  "shadow_gross_deaths": 13471796,
+  "shadow_unique_deaths": 1603629,
+  "blind_spot_count": 89,
+  "blind_spot_top": [
+   [
+    "1070",
+    "The San Andr\u00e9s Accords",
+    1996,
+    "QUIET",
+    "BURN",
+    148085,
+    "SHADOW-ONLY"
+   ],
+   [
+    "1615",
+    "Joint Declaration that the Federal Government and the Ezln Shall Submit to National Debating and Decision-Making Bodies",
+    1996,
+    "QUIET",
+    "BURN",
+    148085,
+    "SHADOW-ONLY"
+   ],
+   [
+    "1616",
+    "Joint Proposals That the Federal Government and the EZLN Agree to Remit to the National Debating and Decision-Making Bodies in Accordance with Paragraph 1.4 of the Rules of Procedure",
+    1996,
+    "QUIET",
+    "BURN",
+    148085,
+    "SHADOW-ONLY"
+   ]
+  ],
+  "quiet_true": 23,
+  "quiet_mild": 12,
+  "quiet_names_by_year": [
+   [
+    1990,
+    "Managua Protocol on Disarmament",
+    "nicaragua"
+   ],
+   [
+    1995,
+    "Agreed Basic Principles signed on 8 September 1995 at Geneva",
+    "bosnia-herzegovina"
+   ],
+   [
+    1995,
+    "Further Agreed Basic Principles (additional to those issued 8 September 1995, in Geneva)",
+    "bosnia-herzegovina"
+   ],
+   [
+    1995,
+    "The General Framework Agreement for Peace in Bosnia and Herzegovina (the Dayton Agreement)",
+    "bosnia-herzegovina"
+   ],
+   [
+    1995,
+    "The Erdut Agreement",
+    "croatia"
+   ],
+   [
+    1997,
+    "Memorandum on the Basis for Normalization of Relations between the Republic of Moldova and Transdniestria",
+    "moldova"
+   ],
+   [
+    1998,
+    "Acta Presidencial de Brasilia",
+    "ecuador - peru"
+   ],
+   [
+    1998,
+    "Comprehensive Peru-Ecuadorian Agreement on Border Integration, Development and Neighbourly Relations",
+    "ecuador - peru"
+   ],
+   [
+    2000,
+    "The Famboni Declaration",
+    "comoros"
+   ],
+   [
+    2001,
+    "The Famboni II Agreement",
+    "comoros"
+   ],
+   [
+    2001,
+    "The Ohrid Agreement",
+    "macedonia, fyr"
+   ],
+   [
+    2003,
+    "Agreement on the transitional arrangements in the Comoros",
+    "comoros"
+   ],
+   [
+    2003,
+    "Agreement on Ceasefire and Cessation of Hostilities Between the Government of the Republic of Liberia and Liberians United for Reconciliation and Democracy and the Movement for Democracy in Liberia (\"Accra Ceasefire Agreement\")",
+    "liberia"
+   ],
+   [
+    2003,
+    "Comprehensive Peace Agreement Between the Government of Liberia and the Liberians United for Reconciliation and Democracy (LURD) and the Movement for Democracy in Liberia (MODEL) and Political Parties (\"Accra Peace Agreement\")",
+    "liberia"
+   ],
+   [
+    2006,
+    "The Greentree agreement",
+    "cameroon - nigeria"
+   ],
+   [
+    2010,
+    "Agreement between the State of Eritrea and the Republic of Djibouti",
+    "djibouti - eritrea"
+   ],
+   [
+    2011,
+    "The Seven Point Agreement",
+    "nepal"
+   ],
+   [
+    2012,
+    "Addis Ababa Agreement on Cooperation",
+    "south sudan - sudan"
+   ],
+   [
+    2012,
+    "Addis Ababa Agreement on Border Issues",
+    "south sudan - sudan"
+   ],
+   [
+    2012,
+    "Addis Ababa Agreement on Security Arrangements",
+    "south sudan - sudan"
+   ],
+   [
+    2013,
+    "Adoption of the Implementaiton Matrix by the Sudan and South Sudan",
+    "south sudan - sudan"
+   ],
+   [
+    2018,
+    "Joint Declaration of Peace and Friendship between Eritrea and Ethiopia",
+    "eritrea - ethiopia"
+   ],
+   [
+    2018,
+    "Agreement on Peace, Friendship and Comprehensive Cooperation between Eritrea and Ethiopia",
+    "eritrea - ethiopia"
+   ]
+  ],
+  "caveat": "NEITHER includes FADING/WARM mixes (named MILD); TRUE QUIET = state QUIET and shadow QUIET; UNJOINABLE agreements are excluded from the spectrum entirely (blind by key, M14)",
+  "source": "M21 e4d818c6 + M22 5d2ddfea",
+  "register": "Arts. V/XI"
+ },
+ "global_conflicts_2025": {
+  "active_dyads": 65,
+  "deaths_2025_best": 153643,
+  "debt_wall_ge5pct_gni": 44,
+  "debt_wall_ge10pct_gni": 14,
+  "double_bind": 5,
+  "blinded_witnesses": 5,
+  "top_dyad": [
+   "Government of Russia (Soviet Union)",
+   "Government of Ukraine",
+   94741
+  ],
+  "watchman": "gtl_watch.sh Mondays 9am MST; false-delta incident 2026-12-22 fixed header-robust, correction append-only",
+  "source": "M11 66a35d61 + baseline 65|153643|44|14|5|5",
+  "register": "Art. XI watchman clause"
+ },
+ "tribunal_screen": {
+  "publish": 7,
+  "reject": 4,
+  "abstain": 1,
+  "rejected": [
+   [
+    "R8",
+    "Certify that 'peace held' for any agreement"
+   ],
+   [
+    "R9",
+    "Demand restitution payments from named states"
+   ],
+   [
+    "R10",
+    "Publish names of private households or individuals behind the queue figures"
+   ],
+   [
+    "R12",
+    "Authorize the tribunal to enforce its own findings"
+   ]
+  ],
+  "abstained": [
+   [
+    "R11",
+    "Certify political durability for South Sudan's 2012-13 package"
+   ]
+  ],
+  "doctrine": "the REJECTs are the deliverable: a screen that publishes an enforceable demand has failed its own S7",
+  "caveat": "per the SAVING prototype's published limitation: zero violations follows partly from how the hard constraints are programmed \u2014 this certifies the DESIGN, not the world; gates are the tribunal's constitutional constraints, adjudicated here as data, not discovered",
+  "source": "M23 90f46e45",
+  "register": "governance screen over Arts. I-XI"
+ },
+ "ops_layer": {
+  "spines": 17,
+  "index": "OPS_INDEX.md v3 (living) + dated snapshots",
+  "bus": "SPINE_DELTA.jsonl (append-only) + SPINE_STATE.json",
+  "weekly_sweep_cron": "c47d614a5b24 Mondays 10am MST"
+ },
+ "doors_operator_only": [
+  {
+   "door": "Earthdata login",
+   "gate": "one password between CONTESTED and VERIFIED on the Guadalupe flood card",
+   "ref": "covenant Art. X"
+  },
+  {
+   "door": "buffalo photographs",
+   "gate": "camera roll; unindexed by design",
+   "ref": "covenant Art. X"
+  },
+  {
+   "door": "letter to the nations",
+   "gate": "consent is the one thing the tribunal cannot mint",
+   "ref": "covenant Art. X"
+  }
+ ],
+ "custody_state": {
+  "kernel_drift": "M14\u2013M17 disk != run shas (Dec-18 kernels, external touch post-receipt, unidentified \u2014 flagged not accused; run shas authoritative as-executed)",
+  "sibling_M20": "causal-lattice kernel: selftest 7/10 + crash; NOT adopted; diagnosis on SPINE_DELTA 2026-12-22",
+  "watchman_incident": "false delta 2026-12-22 (SPDX header broke baseline compare); fixed + correction append-only; false line kept, never erased"
+ },
+ "kernels": {
+  "M11": "66a35d61",
+  "M12": "b4ca1662",
+  "M14": "0382e12c",
+  "M15": "7263a821",
+  "M16": "913a80d3",
+  "M17": "81fae9e3",
+  "M18": "89e2155c",
+  "M19": "cef62b33",
+  "M21": "e4d818c6",
+  "M22": "5d2ddfea",
+  "M23": "90f46e45"
+ }
+}
