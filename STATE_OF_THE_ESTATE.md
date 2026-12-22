@@ -43,13 +43,15 @@
 
 **The question the whole front is built on:** *Is the 1.25-gigawatt project grandfathered out from under the special-use-permit ordinance the county just passed — and can a constant gigawatt-scale load, plus its cooling water, be certified in a basin whose largest reservoir is at 27% and facing federal cuts?* Land, water, and power each now have to answer in writing, from their own file, on the clock.
 
+**ADWR response (Dec 21, 2026) — the water leg, refined by the agency's own words.** Two ADWR requests are now on file: **121926Crawford** (the Entrata CAAWS water-supply request above) and **122126Crawford** (the data-center-water-authority question). ADWR's substantive reply to the second (Ricardo Fuentes, Public Records Coordinator) narrows the thesis honestly: *ADWR's regulatory authority over water use at data centers is limited to facilities using large-scale cooling towers (Program Code 18), and only within an Active Management Area* — outside an AMA that cooling-tower authority does not reach the project, and data-center water-use records live with the **municipal water provider**, not ADWR. For a city data center, ADWR says supply "is up to its discretion based on its own available resources." **The consequence for White Hills:** unincorporated Mohave County sits outside Arizona's Active Management Areas, so the "100-year Certificate of Assured Water Supply" lever may be limited or inapplicable there — CAAWS certification binds subdivisions inside AMAs. The real water-governance levers for a White Hills data center are therefore **Mohave County land use + the local/rural water provider's portfolio**, with ADWR engaged only if the project sits in an AMA or draws on state-certified water. ADWR's recommended contacts for the general data-center-water picture (not White Hills-specific): City of Mesa (Weston Brown, Weston.Brown@MesaAZ.gov), City of Phoenix (Mike Gertzman, michael.gertzman@phoenix.gov), City of Chandler (Stephanie Romero, stephanie.romero@chandleraz.gov), and WIFA (azwifa.gov). *The honest update: the water leg is not dead — it is re-aimed. The certificate question stays open on 121926Crawford; the regulatory-authority question is answered, and the answer moves the lever from ADWR to the county and the municipal provider.*
+
 **Companion artifact:** `THE_125_GIGAWATT_MIRAGE.md` (the public-facing on-the-record exposé).
 
 ---
 
 ## 2. FRONT TWO — The ERA / rental-assistance fraud referral
 
-**The subject:** the Emergency Rental Assistance Program (and ERA2) — documented improper payments, fake-landlord fraud, contractor control failures. The headline finding sent to press: **2,993,127 applicant households received $0 — 49.4% of applicants got nothing** *(dossier-asserted; source in the evident spine — see §8 for provenance status)*.
+**The subject:** the Emergency Rental Assistance Program (and ERA2) — documented improper payments, fake-landlord fraud, contractor control failures. The headline finding sent to press: **2,993,127 applicant households received $0 — 49.4% of applicants got nothing** *(verified against Treasury's published ERA2 file and independently recomputed from the 52-jurisdiction dataset — see the provenance note below)*.
 
 **FIRED / ACKNOWLEDGED (December 18, 2026):**
 
