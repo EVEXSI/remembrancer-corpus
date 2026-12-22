@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: CC-BY-4.0 -->
+<!-- (c) 2026 Steven V. Crawford-Maggard / EvezArt -->
 # THE VINDICATION REGISTER
 ### Being the Restitution Ledger of the Emergency Rental Assistance Program (ERA2) — what the queue was owed, at the rates actually paid
 
@@ -73,6 +75,19 @@ The state forensics named twenty-nine jurisdictions "the graveyard" — NARROW (
 - The admin counter-evidence: the graveyard's allocation-weighted admin share is **9.27% — cheaper than the national 12.24%.** Cheap administration did not buy delivery; the interface spread is not overhead.
 - The five largest debtors inside the graveyard: Indiana $1,210,246,445 · Texas $1,195,422,008 · Florida $1,121,678,557 · Illinois $928,241,756 · North Carolina $750,040,331.
 - Kill condition: recompute from `era2_state_forensics.csv` and `M15_results.json`; if the quadrant labels ever diverge from the documented criterion, the criterion governs the label (S2 enforces exact match).
+
+---
+
+**ARTICLE XI — THE FULL SPECTRUM, AND THE NAMES OF THE PEACE** *(addendum, 2026-12-22; kernels Ω-M21 sha e4d818c6b020ae01 and Ω-M22 sha 5d2ddfea9f445805; selftests six of six each; results `global/M21_results.json`, `global/M22_results.json`)*
+
+Article V printed the treaty ledger as the state register could see it: 349 scored, 225 broken, the world keeping 35.5% of its paper peaces. Article V's own shadow addendum (M18/M19) proved the state register blind off-register: 315 of 374 agreements signed in countries that burned afterward; 1,603,629 unique shadow deaths. This article fuses both registers into one verdict per agreement, crossfooted against M12 and M18 before any fusion was allowed:
+
+- **Full-spectrum tally: BOTH 218 · STATE-ONLY 7 · SHADOW-ONLY 89 · NEITHER 35 · UNJOINABLE 25.** The 89 SHADOW-ONLY are the blind spot at verdict level — agreements the state ledger scored QUIET or FADING while their country logged one hundred or more non-state or one-sided deaths after the signature. Top of that list: the San Andrés Accords, 1996 — state register QUIET, shadow **148,085** (Mexico, Chiapas); the Ouagadougou Accord, 1994, shadow 45,072; a 2015 preparatory consultation, shadow 36,516.
+- **The full-spectrum kept score is therefore 35 of 374 — 9.4% — agreements quiet in neither fire.** Three hundred fourteen of three hundred seventy-four (84.0%) burned in at least one register. The 35.5% of Article V was the state ledger's view with one eye closed. It is republished here as a single-register figure, never as the world's score.
+- **But a ledger that only prints fires is half a ledger (M22).** The NEITHER thirty-five splits into **TRUE QUIET — twenty-three agreements, state QUIET and shadow QUIET** — and twelve MILD fades/warms, all named in `M22_results.json`. The twenty-three, by year: Managua Protocol on Disarmament (Nicaragua, 1990); the Bosnia package — General Framework Agreement, Erdut Agreement (1995); Moldova normalization memorandum (1997); the Ecuador–Peru Brasília Acta and Border Integration agreements (1998); the Famboni Declaration series (Comoros, 2000–2003); the Ohrid Agreement (Macedonia, 2001); the Liberia ceasefire and Comprehensive Peace Agreement (2003); the Greentree Agreement (Cameroon–Nigeria, Bakassi, 2006); the Djibouti–Eritrea agreement (2010); the Nepal Seven Point Agreement (2011); the South Sudan–Sudan Addis Ababa package and Implementation Matrix (2012–2013); and the Eritrea–Ethiopia peace declarations (2018).
+- **The caveat that prints beside the names:** register-quiet is not peace-certified. TRUE QUIET means no twenty-five-plus-death battle dyad under the agreement's own conflict code and no hundred-plus off-register deaths in its country after signing — it does not certify political durability. The ledger's own list proves it: the 2012–2013 Addis Ababa package sits in TRUE QUIET, and the war that followed South Sudan's independence wears a different conflict code. The measure is continuity of blood under an identifier, not the survival of a promise. The peace is named; the caveat is stapled.
+- **The twenty-five UNJOINABLE agreements are excluded from the spectrum entirely** — blind by key (M14), recorded not interpolated.
+- Kill condition: recompute from the receipted UCDP v26.1/2.2.2 files; any agreement moving between full-spectrum classes republishes the tally with the move annotated, and any TRUE QUIET name contradicted by a receipted death record under its own conflict code withdraws that name by the same hand.
 
 ---
 
